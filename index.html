@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Image Slider - E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Premium Products Collection</h1>
+            <nav>
+                <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+            </nav>
+        </header>
+
+        <div class="products-grid">
+            <!-- Headphones Product -->
+            <section class="product-section reveal" data-product="headphones">
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="slider" id="slider-headphones">
+                            <div class="slide active">
+                                <img src="images/headphones1.jpeg" alt="Headphones 1" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">1/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/headphones2.jpeg" alt="Headphones 2" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">2/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/headphones3.jpeg" alt="Headphones 3" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">3/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/headphones4.jpeg" alt="Headphones 4" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">4/4</span></div>
+                            </div>
+                        </div>
+                        <button class="nav-btn prev-btn" id="prev-headphones">‹</button>
+                        <button class="nav-btn next-btn" id="next-headphones">›</button>
+                        <div class="dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                            <span class="dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h2>Wireless Noise-Cancelling Headphones</h2>
+                    <p class="description">Premium sound with 30+ hours battery.</p>
+                    <div class="purchase-section">
+                        <div class="price-large">$199.99</div>
+                        <button class="add-to-cart-btn" data-product="headphones" data-price="199.99">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Earbuds Product -->
+            <section class="product-section reveal" data-product="earbuds">
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="slider" id="slider-earbuds">
+                            <div class="slide active">
+                                <img src="images/earbuds1.jpeg" alt="Earbuds 1" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">1/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/earbuds2.jpeg" alt="Earbuds 2" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">2/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/earbuds3.jpeg" alt="Earbuds 3" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">3/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/earbuds4.jpeg" alt="Earbuds 4" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">4/4</span></div>
+                            </div>
+                        </div>
+                        <button class="nav-btn prev-btn" id="prev-earbuds">‹</button>
+                        <button class="nav-btn next-btn" id="next-earbuds">›</button>
+                        <div class="dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                            <span class="dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h2>True Wireless Earbuds</h2>
+                    <p class="description">Compact earbuds with crystal-clear audio.</p>
+                    <div class="purchase-section">
+                        <div class="price-large">$89.99</div>
+                        <button class="add-to-cart-btn" data-product="earbuds" data-price="89.99">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Phone Product -->
+            <section class="product-section reveal" data-product="phone">
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="slider" id="slider-phone">
+                            <div class="slide active">
+                                <img src="images/phone1.jpeg" alt="Phone 1" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">1/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/phone2.jpeg" alt="Phone 2" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">2/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/phone3.jpeg" alt="Phone 3" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">3/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/phone4.jpeg" alt="Phone 4" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">4/4</span></div>
+                            </div>
+                        </div>
+                        <button class="nav-btn prev-btn" id="prev-phone">‹</button>
+                        <button class="nav-btn next-btn" id="next-phone">›</button>
+                        <div class="dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                            <span class="dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h2>Smartphone Pro</h2>
+                    <p class="description">Latest flagship phone with advanced camera.</p>
+                    <div class="purchase-section">
+                        <div class="price-large">$999.99</div>
+                        <button class="add-to-cart-btn" data-product="phone" data-price="999.99">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Computer Product -->
+            <section class="product-section reveal" data-product="computer">
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="slider" id="slider-computer">
+                            <div class="slide active">
+                                <img src="images/computer1.jpeg" alt="Computer 1" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">1/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/computer2.jpeg" alt="Computer 2" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">2/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/computer3.jpeg" alt="Computer 3" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">3/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/computer4.jpeg" alt="Computer 4" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">4/4</span></div>
+                            </div>
+                        </div>
+                        <button class="nav-btn prev-btn" id="prev-computer">‹</button>
+                        <button class="nav-btn next-btn" id="next-computer">›</button>
+                        <div class="dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                            <span class="dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h2>Gaming Laptop</h2>
+                    <p class="description">High-performance computer for gaming and work.</p>
+                    <div class="purchase-section">
+                        <div class="price-large">$1299.99</div>
+                        <button class="add-to-cart-btn" data-product="computer" data-price="1299.99">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Fridge Product -->
+            <section class="product-section reveal" data-product="fridge">
+                <div class="slider-container">
+                    <div class="slider-wrapper">
+                        <div class="slider" id="slider-fridge">
+                            <div class="slide active">
+                                <img src="images/fridge1.jpeg" alt="Fridge 1" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">1/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/fridge2.jpeg" alt="Fridge 2" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">2/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/fridge3.jpeg" alt="Fridge 3" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">3/4</span></div>
+                            </div>
+                            <div class="slide">
+                                <img src="images/fridge4.jpeg" alt="Fridge 4" class="slide-image">
+                                <div class="slide-overlay"><span class="slide-number">4/4</span></div>
+                            </div>
+                        </div>
+                        <button class="nav-btn prev-btn" id="prev-fridge">‹</button>
+                        <button class="nav-btn next-btn" id="next-fridge">›</button>
+                        <div class="dots-container">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                            <span class="dot" data-slide="3"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h2>Smart Refrigerator</h2>
+                    <p class="description">Energy-efficient fridge with smart features.</p>
+                    <div class="purchase-section">
+                        <div class="price-large">$899.99</div>
+                        <button class="add-to-cart-btn" data-product="fridge" data-price="899.99">Add to Cart</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
